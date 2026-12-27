@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FS Notifier Privacy Policy</title>
+<meta name="description" content="Privacy Policy for FS Notifier, an Android notification alert app. No account, notification content stays on your device, no ads or analytics.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#16324f">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --ink: #17202a;
+    --muted: #576574;
+    --accent: #16324f;
+    --accent-soft: #e8eef5;
+    --rule: #dde3ea;
+    --code-bg: #eef1f5;
+    --link: #0b5cab;
+    --radius: 14px;
+    --max: 780px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e141b;
+      --surface: #151d27;
+      --ink: #e8edf2;
+      --muted: #a3afbd;
+      --accent: #9ec5f0;
+      --accent-soft: #1d2a3a;
+      --rule: #2a3644;
+      --code-bg: #1d2733;
+      --link: #8fc1ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 20px 64px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 28px 26px 22px;
+    margin-bottom: 22px;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: clamp(1.7rem, 4.5vw, 2.15rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px;
+  }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  .meta strong { color: var(--ink); font-weight: 600; }
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-bottom: 22px;
+  }
+  nav.toc h2 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+  nav.toc ol { margin: 0; padding-left: 1.25em; columns: 2; column-gap: 28px; }
+  nav.toc li { margin: 2px 0; break-inside: avoid; }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  main {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 8px 26px 26px;
+  }
+  section { padding-top: 22px; margin-top: 22px; border-top: 1px solid var(--rule); }
+  section:first-of-type { border-top: 0; }
+  h2 {
+    font-size: 1.3rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+  }
+  h3 { font-size: 1.03rem; margin: 22px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  .summary {
+    background: var(--accent-soft);
+    border-radius: 10px;
+    padding: 14px 18px 6px;
+    margin: 0 0 6px;
+  }
+  .summary p:last-child { margin-bottom: 8px; }
+  .callout {
+    border-left: 4px solid var(--accent);
+    background: var(--accent-soft);
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+  }
+  .callout strong { display: inline; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--code-bg);
+    padding: 1px 5px;
+    border-radius: 5px;
+  }
+  .table-scroll { overflow-x: auto; margin: 0 0 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--rule); }
+  th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  tbody tr:last-child td { border-bottom: 0; }
+  footer {
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 26px 10px 0;
+  }
+  footer a { color: inherit; }
+  @media (max-width: 600px) {
+    .wrap { padding: 16px 12px 44px; }
+    header.hero { padding: 22px 18px 18px; }
+    main { padding: 4px 18px 20px; }
+    nav.toc ol { columns: 1; }
+  }
+  @media print {
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .wrap { max-width: none; padding: 0; }
+    header.hero, main, nav.toc { border: 0; background: #fff; padding: 0; margin: 0 0 12px; }
+    nav.toc { display: none; }
+    a { color: #000; text-decoration: none; }
+    a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; word-break: break-all; }
+    section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">FS Notifier · Android</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Effective date:</strong> December 27, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> December 27, 2026</p>
+  </header>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#device-access">Information the app accesses on your device</a></li>
+      <li><a href="#local-data">Data stored locally on your device</a></li>
+      <li><a href="#off-device">Data processed off your device</a></li>
+      <li><a href="#never-collect">What we never collect</a></li>
+      <li><a href="#rights">Legal bases and your rights</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <p>FS Notifier ("FS Notifier", "the app", "we", "us", "our") is an Android application developed by Fenil. It watches notifications from apps you choose and alerts you when one matches a rule you created — for example, a message from a particular sender, even while you are using another app or the screen is locked.</p>
+    <p>This policy explains what the app accesses, what stays on your device, what leaves it, and the choices you have. It applies to FS Notifier for Android, package name <code>com.fsnotifier.app</code>.</p>
+
+    <div class="summary">
+      <p><strong>In short</strong></p>
+      <ul>
+        <li><strong>No account.</strong> FS Notifier does not require an account, sign-in, email address or phone number.</li>
+        <li><strong>Your rules and notification matches stay on your device.</strong> We do not operate a server that collects them, and notification content is never sent to us.</li>
+        <li><strong>Notification access is used on-device only</strong>, to check notifications against your rules and present alerts you configured.</li>
+        <li><strong>Pro purchases</strong> are processed by Google Play and managed with RevenueCat. We never receive your card or bank details.</li>
+        <li><strong>No ads, no analytics, no tracking, no selling of personal data.</strong></li>
+        <li><strong>One network request</strong> fetches a static coupon list over HTTPS without sending personal data; the hosting provider sees standard request metadata such as your IP address.</li>
+      </ul>
+    </div>
+
+    <section id="device-access">
+      <h2>1. Information the app accesses on your device</h2>
+
+      <h3>1.1 Notification access</h3>
+      <p>FS Notifier uses Android's Notification Listener access to read notifications posted by other apps, such as messaging and email apps. For each notification this normally includes the posting app, notification title, text or messages, sender or conversation name, and timestamp.</p>
+      <p>This information is processed <strong>only on your device</strong> to:</p>
+      <ul>
+        <li>compare notifications against the alert rules you created;</li>
+        <li>show the alert you chose (full-screen alert, large card, notification, sound, vibration);</li>
+        <li>save the alert's content in the app's private local storage when needed to display, snooze, recover or repeat an alert you configured.</li>
+      </ul>
+      <p>Notification content is <strong>not transmitted</strong> to FS Notifier's developer, RevenueCat, Google or any other party. The app never posts your notification content in its own notifications: FS Notifier's own notifications on the lock screen show generic text only.</p>
+      <p>You can turn notification access off at any time in Android Settings → Notification access. Without it, FS Notifier cannot see notifications and its alerts will not fire.</p>
+
+      <h3>1.2 Display over other apps (overlay permission)</h3>
+      <p>FS Notifier asks for the "Display over other apps" permission so it can show a full-screen or large-card alert <strong>on top of the app you are using</strong> when Android's full-screen intent route is unavailable. Before sending you to that setting, the app shows an in-app disclosure explaining this.</p>
+      <div class="callout">
+        <strong>What the overlay is used for:</strong> the overlay is used <strong>only</strong> to present the alert UI you configured. FS Notifier does <strong>not</strong> read, capture or record your screen content, does <strong>not</strong> inspect what you type or tap in other apps, and does <strong>not</strong> draw over other apps except while an alert you configured is being shown.
+      </div>
+
+      <h3>1.3 Other permissions and why they are used</h3>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col">Permission / access</th><th scope="col">Purpose</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Show FS Notifier's own alert and status notifications.</td></tr>
+            <tr><td>Full-screen intent</td><td>Show an alert over the lock screen when the screen is locked or off.</td></tr>
+            <tr><td>Exact alarms</td><td>Schedule snoozes and "remind later" alerts at the time you chose.</td></tr>
+            <tr><td>Battery optimization exemption</td><td>Keep alerts reliable when the phone is idle. The app never runs in the background for any other purpose.</td></tr>
+            <tr><td>Foreground service, wake lock, media playback</td><td>Keep an active alert and its alarm tone running until it ends, with a visible ongoing notification.</td></tr>
+            <tr><td>Receive boot completed</td><td>Restore pending scheduled alerts after the phone restarts.</td></tr>
+            <tr><td>Vibrate</td><td>Vibrate for alerts when you enabled vibration.</td></tr>
+            <tr><td>Internet</td><td>Fetch the static coupon catalogue and support Pro purchase and entitlement checks.</td></tr>
+            <tr><td>Contacts (system picker only)</td><td>FS Notifier does <strong>not</strong> request the Android contacts permission. When you tap "Pick sender", Android's system contact picker lets you choose one person; only that contact's display name is returned to the app and saved locally as the rule's sender filter. The app cannot read your contacts list.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The app does <strong>not</strong> request access to your location, camera, microphone, photos, files, SMS, call logs, contacts list, accessibility services or notification policy (Do Not Disturb). It does not use accessibility services and does not query all installed apps.</p>
+    </section>
+
+    <section id="local-data">
+      <h2>2. Data stored locally on your device</h2>
+      <p>FS Notifier stores the following in its private app storage, which other apps cannot read:</p>
+      <ul>
+        <li><strong>Alert rules you create:</strong> chosen app package and label, match type, match pattern, sender filter (if set), alert mode, notification time setting, tone, stream, volume/repeat/cooldown/quiet-hours/snooze settings, enabled state, timestamps.</li>
+        <li><strong>Observed apps list:</strong> package names and last-seen time of apps that posted notifications, used to help you pick an app in the rule builder.</li>
+        <li><strong>Alert snapshots and session state:</strong> the notification content that matched a rule, kept only while an alert is active, pending, snoozed or awaiting retry so the alert survives app restarts; and the alert session's state, timers and priority.</li>
+        <li><strong>Coupon catalogue cache:</strong> the downloaded static coupon list, cached to avoid refetching it on every screen open.</li>
+        <li><strong>Settings and preferences:</strong> your app settings, onboarding state, and similar UI preferences.</li>
+      </ul>
+      <p><strong>Retention and deletion.</strong> Local data stays on your device until you delete it or the app no longer needs it:</p>
+      <ul>
+        <li>A rule remains until you delete it in the app.</li>
+        <li>Temporary alert snapshots and session rows are removed when an alert ends, and stale rows are purged automatically (including any row older than 7 days on app start).</li>
+        <li>The coupon cache is replaced when a newer list is fetched.</li>
+        <li>You can remove all local data at any time by clearing FS Notifier's storage in Android Settings → Apps → FS Notifier → Storage, or by uninstalling the app.</li>
+      </ul>
+      <p>Android backup and device-to-device transfer are disabled for FS Notifier, so this local data is not copied to Google's cloud backup or another device. We do not hold a copy of it and cannot access or recover it for you.</p>
+    </section>
+
+    <section id="off-device">
+      <h2>3. Data processed off your device</h2>
+      <p>The current version of FS Notifier works entirely on-device except for Pro purchases (via Google Play and RevenueCat) and the coupon catalogue request described below.</p>
+
+      <h3>3.1 Google Play Billing and RevenueCat (FS Notifier Pro)</h3>
+      <p>FS Notifier Pro is an optional one-time purchase. Paid features are "unlocked" purchases, not subscriptions.</p>
+      <ul>
+        <li><strong>Google Play</strong> processes your payment. Google receives your payment details; we never see or receive your card, bank or other payment details. Google Play provides the app with purchase information such as the product ID (<code>pro_unlock</code> or <code>pro_unlock_50</code>), purchase token and order details so the purchase can be completed and restored.</li>
+        <li><strong>RevenueCat, Inc.</strong> (United States) is our purchase-management provider. The app sends purchase and entitlement information to RevenueCat so that Pro can be validated, restored after reinstalling or switching devices, and supported across updates. RevenueCat receives or generates:
+          <ul>
+            <li>an anonymous RevenueCat app user ID (not your name or email, because FS Notifier has no account);</li>
+            <li>which products you purchased, purchase dates and entitlement status;</li>
+            <li>app, device and operating-system information (such as app version, OS version, device model, country and IP address);</li>
+            <li>diagnostic and network data related to the purchase request.</li>
+          </ul>
+        </li>
+        <li>We see purchase and entitlement information in RevenueCat's dashboard (for example, that a Pro entitlement was purchased, which product was bought and when, and in which country). We use it only to provide, troubleshoot and improve Pro and to prevent fraud. We do not use it for advertising.</li>
+        <li>RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy" rel="noopener">https://www.revenuecat.com/privacy</a></li>
+        <li>Google's privacy policy: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></li>
+      </ul>
+      <p>If you do not buy Pro, no purchase data is sent to RevenueCat (the RevenueCat SDK may still initialise with the app so it can offer and restore purchases; it does not receive your notification content or rules).</p>
+
+      <h3>3.2 Coupon catalogue</h3>
+      <p>When you open the Pro screen and the cached coupon list is older than 24 hours, FS Notifier makes a plain HTTPS <code>GET</code> request to fetch a static JSON coupon list from GitHub Pages (or another static host we configure). The request contains <strong>no</strong> user identifiers, tracking parameters, notification content, rules, contact information or purchase data. The hosting provider (GitHub, Inc.) necessarily sees standard request metadata such as your IP address, the time of the request, your user agent and the requested file; GitHub handles this under its own privacy statement: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a>.</p>
+      <p>Coupon codes you type are checked <strong>on your device</strong> against the downloaded list and are not sent to us or to the catalogue host. If the request fails, the app uses its cached copy or a built-in fallback list.</p>
+
+      <h3>3.3 No other off-device processing</h3>
+      <p>We do not operate a backend server, and FS Notifier does not include advertising, analytics, crash-reporting or social-login SDKs. The app does not collect or send your name, email address, phone number, contacts, location, photos, files, notification content or screen content to us or to any third party.</p>
+    </section>
+
+    <section id="never-collect">
+      <h2>4. What we never collect</h2>
+      <p>We do not collect or request:</p>
+      <ul>
+        <li>your name, email address, postal address or phone number;</li>
+        <li>your contacts list (only the one display name you pick through Android's system picker is stored locally);</li>
+        <li>your location;</li>
+        <li>your photos, videos, files or documents;</li>
+        <li>your microphone, camera or screen content;</li>
+        <li>your SMS or call logs;</li>
+        <li>your health or biometric data;</li>
+        <li>your notification content (it is processed on-device only).</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>5. Legal bases and your rights</h2>
+      <p>Where data protection laws such as the EU/UK GDPR apply, the controller is Fenil, reachable at <a href="mailto:learnerfvs@gmail.com">learnerfvs@gmail.com</a>. We rely on:</p>
+      <ul>
+        <li><strong>performance of a contract</strong> — to provide Pro features you purchase and to restore them;</li>
+        <li><strong>legitimate interests</strong> — to keep purchases secure and prevent fraud, and to maintain the app;</li>
+        <li><strong>legal obligations</strong> — where tax, accounting or consumer law requires us to retain purchase records.</li>
+      </ul>
+      <p>Depending on where you live, you may have the right to:</p>
+      <ul>
+        <li>access the personal data we hold about you;</li>
+        <li>request correction, deletion or restriction of it;</li>
+        <li>object to processing or request portability;</li>
+        <li>withdraw consent where processing is based on consent;</li>
+        <li>lodge a complaint with your local data protection authority.</li>
+      </ul>
+      <p>We do not sell your personal information and do not share it for cross-context behavioural advertising (as those terms are used under the California Consumer Privacy Act, as amended). We do not discriminate against you for exercising your privacy rights. FS Notifier does not knowingly collect the personal information of children under 16 for sale or sharing.</p>
+      <p>Because FS Notifier has no accounts and we hold no notification content or rules, most requests concern purchase records. To exercise your rights, email <strong>learnerfvs@gmail.com</strong> with the subject "Privacy Request". Please include the Google Play order number and the approximate purchase date so we can locate the record. We may need to verify your request; we will respond within the time required by law (normally 30 days). You can also contact Google Play and RevenueCat directly for data they hold.</p>
+      <p><strong>International transfers.</strong> Google, RevenueCat and GitHub may process data in the United States and other countries. Where required, they rely on safeguards such as the European Commission's Standard Contractual Clauses. See their privacy policies linked above for details.</p>
+    </section>
+
+    <section id="security">
+      <h2>6. Security</h2>
+      <p>We take reasonable measures designed to protect information:</p>
+      <ul>
+        <li>rules, snapshots and settings are kept in the app's private storage on your device;</li>
+        <li>network requests made by the app use HTTPS;</li>
+        <li>we do not store your notification content on our servers because we do not operate any.</li>
+      </ul>
+      <p>No method of electronic storage or transmission is completely secure. You are responsible for the security of your device, including using a screen lock and keeping your Google Play account secure. You can revoke notification access, overlay and other permissions at any time in Android Settings.</p>
+    </section>
+
+    <section id="children">
+      <h2>7. Children's privacy</h2>
+      <p>FS Notifier is a general-purpose utility not directed to children under 13 (or the minimum age required in your country). We do not knowingly collect personal data from children. If you believe a child has provided personal data to us, contact <a href="mailto:learnerfvs@gmail.com">learnerfvs@gmail.com</a> and we will delete it.</p>
+    </section>
+
+    <section id="changes">
+      <h2>8. Changes to this policy</h2>
+      <p>We may update this policy as the app changes. When we do, we will revise the "Last updated" date at the top of this page. For material changes, we will provide additional notice, such as an in-app notice or an update to the Play Store listing, before the change takes effect. Where required by law, we will ask for your consent. The current version is always available at the URL linked from the Play Store listing and from the app.</p>
+    </section>
+
+    <section id="contact">
+      <h2>9. Contact us</h2>
+      <p><strong>Developer:</strong> Fenil<br>
+      <strong>Email:</strong> <a href="mailto:learnerfvs@gmail.com">learnerfvs@gmail.com</a><br>
+      <strong>App:</strong> FS Notifier (<code>com.fsnotifier.app</code>)</p>
+      <p>If you have questions about this policy or FS Notifier's privacy practices, email us with "Privacy" in the subject line. We aim to respond within 30 days.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>FS Notifier Privacy Policy · Effective December 27, 2026 · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </footer>
+</div>
+</body>
+</html>
